@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>College Portal</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <div class="header-content">
+          <div class="logo">
+            <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+              <path d="M12 14l9-5-9-5-9 5 9 5z"/>
+              <path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/>
+              <path d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222"/>
+            </svg>
+            <h1>College Portal</h1>
+          </div>
+          <nav class="nav">
+            <button class="nav-btn active" data-section="dashboard">Dashboard</button>
+            <button class="nav-btn" data-section="students">Students</button>
+            <button class="nav-btn" data-section="courses">Courses</button>
+            <button class="nav-btn" data-section="announcements">Announcements</button>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main class="main">
+      <div class="container">
+        <section id="dashboard" class="section active">
+          <h2 class="section-title">Dashboard</h2>
+          <div class="stats-grid">
+            <div class="stat-card">
+              <div class="stat-icon students-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                  <circle cx="9" cy="7" r="4"/>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                </svg>
+              </div>
+              <div class="stat-content">
+                <div class="stat-value" id="totalStudents">0</div>
+                <div class="stat-label">Total Students</div>
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-icon courses-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                  <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+                  <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+                </svg>
+              </div>
+              <div class="stat-content">
+                <div class="stat-value" id="totalCourses">0</div>
+                <div class="stat-label">Available Courses</div>
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-icon announcements-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                  <circle cx="12" cy="12" r="10"/>
+                  <path d="M12 16v-4"/>
+                  <path d="M12 8h.01"/>
+                </svg>
+              </div>
+              <div class="stat-content">
+                <div class="stat-value" id="totalAnnouncements">0</div>
+                <div class="stat-label">Recent Announcements</div>
+              </div>
+            </div>
+
+            <div class="stat-card">
+              <div class="stat-icon gpa-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                  <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                </svg>
+              </div>
+              <div class="stat-content">
+                <div class="stat-value" id="avgGPA">0.00</div>
+                <div class="stat-label">Average GPA</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="dashboard-content">
+            <div class="recent-announcements">
+              <h3>Recent Announcements</h3>
+              <div id="dashboardAnnouncements" class="announcement-list"></div>
+            </div>
+          </div>
+        </section>
+
+        <section id="students" class="section">
+          <div class="section-header">
+            <h2 class="section-title">Students Directory</h2>
+          </div>
+          <div id="studentsGrid" class="cards-grid"></div>
+        </section>
+
+        <section id="courses" class="section">
+          <div class="section-header">
+            <h2 class="section-title">Courses Catalog</h2>
+          </div>
+          <div id="coursesGrid" class="cards-grid"></div>
+        </section>
+
+        <section id="announcements" class="section">
+          <div class="section-header">
+            <h2 class="section-title">Announcements</h2>
+          </div>
+          <div id="announcementsGrid" class="announcements-list"></div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2025 College Portal. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
